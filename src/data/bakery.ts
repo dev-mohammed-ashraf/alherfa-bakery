@@ -48,7 +48,7 @@ export const PRODUCTS: Product[] = [
     name: "كرواسون بالزبدة",
     price: 45,
     category: "pastries",
-    image: "/images/product-croissant.jpg?v=3",
+    image: "/images/product-croissant.jpg?v=4",
     alt: "كرواسون بالزبدة طازج ومقرمش",
   },
   {
@@ -56,7 +56,7 @@ export const PRODUCTS: Product[] = [
     name: "خبز الساوردو",
     price: 75,
     category: "bread",
-    image: "/images/product-sourdough.jpg?v=3",
+    image: "/images/product-sourdough.jpg?v=4",
     alt: "خبز الساوردو الريفي الطبيعي",
   },
   {
@@ -64,7 +64,7 @@ export const PRODUCTS: Product[] = [
     name: "خبز الحبوب المتعددة",
     price: 55,
     category: "bread",
-    image: "/images/product-multigrain.jpg?v=3",
+    image: "/images/product-multigrain.jpg?v=4",
     alt: "خبز الحبوب المتعددة المغطى بالبذور",
   },
   {
@@ -72,7 +72,7 @@ export const PRODUCTS: Product[] = [
     name: "رول القرفة",
     price: 65,
     category: "sweets",
-    image: "/images/product-cinnamon.jpg?v=3",
+    image: "/images/product-cinnamon.jpg?v=4",
     alt: "رول القرفة الطازج بصوص الفانيليا",
   },
   {

@@ -6,4 +6,5 @@ npm-debug.log*
 .DS_Store
 tsconfig.tsbuildinfo
 .vercel
+khamsat-*.png
 
