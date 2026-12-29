@@ -82,8 +82,8 @@ export function MenuSection({
             })}
           </div>
 
-          {/* Menu Heading Block (Left side on desktop, centered on mobile) */}
-          <div className="text-center lg:text-right lg:me-auto lg:ms-10 xl:ms-24 2xl:ms-32">
+          {/* Menu Heading Block (centered horizontally across its lines) */}
+          <div className="text-center lg:me-auto lg:ms-10 xl:ms-24 2xl:ms-32">
             <span className="inline-block text-[clamp(0.78rem,0.9vw,0.95rem)] font-extrabold text-[#C27834] mb-0.5">
               قائمة المخبوزات
             </span>
