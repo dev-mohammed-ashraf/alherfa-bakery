@@ -1,0 +1,75 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background: linear-gradient(180deg, #efe0ce 0%, #ead6bf 50%, #efe0ce 100%);
+  }
+}
+
+/* Exact warm parchment & organic multi-tone canvas matching the mockup */
+.bakery-canvas {
+  background:
+    radial-gradient(ellipse 92% 42% at 16% 45%, rgba(235, 211, 184, 0.58) 0%, rgba(249, 234, 217, 0) 70%),
+    radial-gradient(ellipse 84% 38% at 86% 62%, rgba(232, 207, 179, 0.52) 0%, rgba(249, 234, 217, 0) 72%),
+    linear-gradient(180deg, #f9ead9 0%, #f7e6d2 44%, #f4e0c9 76%, #f7e8d6 100%);
+}
+
+/* Subtle card entrance animation on filter switch */
+@keyframes cardPop {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.animate-card-pop {
+  animation: cardPop 0.3s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes toastIn {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-toast-in {
+  animation: toastIn 0.28s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes badgeBump {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.35);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.animate-badge-bump {
+  animation: badgeBump 0.32s ease;
+}
+
+/* True vector organic S-curve clip for the dark story card on desktop (zero seam or hairline) */
+@media (min-width: 1024px) {
+  .story-card-organic {
+    clip-path: url(#storyOrganicClip);
+  }
+}
